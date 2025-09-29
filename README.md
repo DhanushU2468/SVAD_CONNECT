@@ -1,3 +1,6 @@
+# SVAD_CONNECT
+>>>>>>> 6eecf390c7fce93d68e59e1c4960e27c91426d2b
+=======
 # SVAD Connect
 
 ## Project Overview
@@ -123,3 +126,6 @@ svad_connect/
 MIT License (or specify).
 
 *Note: This is a scaffold; full implementation iterative. Cloud costs apply – monitor AWS billing.*
+=======
+# SVAD_CONNECT
+>>>>>>> 6eecf390c7fce93d68e59e1c4960e27c91426d2b
